@@ -1,16 +1,5 @@
 ## Hi there 👋
-
-<!--
-**Soumojit74/Soumojit74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 - 🔭 I’m currently working on ... East & North-East Frontier Railway Co-operative Bank Ltd.
 - 🌱 I’m currently learning ... Sql and Python 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
+- 👯 I’m looking to collaborate on ... learing projects
 - 📫 How to reach me: ... Mail Id is-soumojitrocks9990@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
